@@ -9,9 +9,9 @@ of reasoning naming the driver behind the number.
 ## The call
 
 > Bitcoin trades at $40,701 at 00:00 UTC on 8 December 2026.
-> Front-running Wednesday's expected 25bp hike, Monday desks squeeze
-> the 77% of retail still long and paying +0.0115% funding through
-> the $40,833 low to the $40,590-$40,812 cluster midpoint:
+> Front-running Wednesday's expected 25bp hike, Monday desks trigger
+> the stops of the 77% of retail long paying +0.0115% funding,
+> burning out midway through the $40,590-$40,812 cluster:
 > ($40,590+$40,812)/2=$40,701.
 
 Four mechanisms converge on the number:

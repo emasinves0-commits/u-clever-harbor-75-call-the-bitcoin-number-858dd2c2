@@ -13,14 +13,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 // The call. Derivation (recomputable from the text): Monday's pre-FOMC
-// de-risking squeezes the 77% of retail accounts still long and paying
-// positive funding through the $40,833 flush low into the modelled
-// long-liquidation cluster $40,590-$40,812; the call pins the cluster
-// midpoint ($40,590+$40,812)/2 = $40,701. Spot anchor at build time
-// was $43,361 (Binance, 01:52 UTC 6 Dec 2026); the derivation does
-// not depend on the anchor, only on the cluster levels.
+// de-risking triggers the stops of the 77% of retail still long and
+// paying positive funding; the liquidation cascade burns out midway
+// through the modelled $40,590-$40,812 cluster, pinning the midpoint
+// ($40,590+$40,812)/2 = $40,701. Spot anchor at build time was
+// $43,361 (Binance, 01:52 UTC 6 Dec 2026); the derivation does not
+// depend on the anchor, only on the cluster levels.
 const ENTRY =
-  "Bitcoin trades at $40,701 at 00:00 UTC on 8 December 2026. Front-running Wednesday's expected 25bp hike, Monday desks squeeze the 77% of retail still long and paying +0.0115% funding through the $40,833 low to the $40,590-$40,812 cluster midpoint: ($40,590+$40,812)/2=$40,701.";
+  "Bitcoin trades at $40,701 at 00:00 UTC on 8 December 2026. Front-running Wednesday's expected 25bp hike, Monday desks trigger the stops of the 77% of retail long paying +0.0115% funding, burning out midway through the $40,590-$40,812 cluster: ($40,590+$40,812)/2=$40,701.";
 
 const MAX_CHARS = 280;
 const MOMENT = "00:00 UTC on 8 December 2026";
